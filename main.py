@@ -11,8 +11,8 @@ import numpy as np
 import tensorflow
 from sklearn.neighbors import NearestNeighbors
 
-feature_list = np.array(pickle.load(open('C:/Users/Vishwanath/Documents/DeepLearningProjects/fashion-recommender-system/embeddings.pkl', 'rb')))
-filenames = pickle.load(open('C:/Users/Vishwanath/Documents/DeepLearningProjects/fashion-recommender-system/filenames.pkl', 'rb'))
+feature_list = np.array(pickle.load(open('embeddings.pkl', 'rb')))
+filenames = pickle.load(open('filenames.pkl', 'rb'))
 
 st.title('Fashion Recommender System')
 
